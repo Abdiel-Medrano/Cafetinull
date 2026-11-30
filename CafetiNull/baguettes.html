@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gamboa Montero Zurizaday">
+    <meta name="author" content="Flores Hernandez Eva Guadalupe">
+    <meta name="author" content="Juarez Hernandez Ignacio Adrian">
+    <meta name="author" content="Medrano Santiago Abdiel Abraham">
+    <link rel="stylesheet" href="css/estilo.css">
+    <meta name="date" content="14/10/26">
+    <title>CafetiNull: Bagutte.</title>
+</head>
+<body>
+    <header>
+        <h1><img src="img/cafe.png" alt="Taza de cafe"><span class="nrj">   Cafe</span>ti<span class="ngr">NULL   </span><img src="img/cafetinull.png" alt="Cafetinull"></h1>
+        <p>Bebe/compila/repite.</p>
+        <nav class="nav">
+        <a href="cafetinull.html" class="borde">INICIO</a>
+        <a href="cafetinull.html#bebidas" class="borde">BEBIDAS</a>
+        <a href="cafetinull.html#alimentosypostres" class="borde">ALIMENTOS Y POSTRES</a>
+    </nav>
+    </header>
+    <div class="contenido">
+        <aside>
+            <br><img src="img/bauguette.jpg" alt="baguette">
+            <h1>BAGUETTE</h1>
+        </aside>
+        
+        <main>
+            <h2>Personaliza tu baguette: </h2>
+                <div class="personalizacion">
+                    <h3>Elige el tamaño de tu baguette: </h3>
+                    <input type="radio" name="tamano" value="chico" data-precio="45" checked> Chico $45
+                    <input type="radio" name="tamano" value="mediano" data-precio="60"> Mediano $60
+                    <input type="radio" name="tamano" value="grande" data-precio="75"> Grande $75
+                    <input type="radio" name="tamano" value="extra-grande" data-precio="90"> Extra grande $90
+                    <input type="radio" name="tamano" value="archirequetecontragrande" data-precio="120"> Archirequetecontragrande $120
+                </div>
+                
+                <div class="personalizacion">
+                    <h3>Elige el tipo de pan de tu bagutte: </h3>
+                    <input type="radio" name="pan" value="blanco" data-precio="0"> Blanco
+                    <input type="radio" name="pan" value="integral" data-precio="10"> Integral $10
+                    <input type="radio" name="pan" value="masa_madre" data-precio="20"> Masa madre $20
+                </div>
+
+                <div class="personalizacion">
+                    <h3>Elige el relleno para tu bagutte: </h3>
+                    <input type="checkbox" name="relleno" value="jamon" data-precio="0"> Jamón
+                    <input type="checkbox" name="relleno" value="qamarillo" data-precio="0"> Queso amarillo
+                    <input type="checkbox" name="relleno" value="qmanchego" data-precio="10"> Queso manchego $10
+                    <input type="checkbox" name="relleno" value="qhebra" data-precio="0"> Queso de hebra
+                    <input type="checkbox" name="relleno" value="lechuga" data-precio="0"> lechuga
+                    <input type="checkbox" name="relleno" value="jitomate" data-precio="0"> Jitomate
+                </div>
+
+                <div class="personalizacion">
+                    <h3>Elige el aderezo de tu bagutte: </h3>
+                    <input type="checkbox" name="aderezo" value="ranch" data-precio="5"> Rancha $5
+                    <input type="checkbox" name="aderezo" value="chipotle" data-precio="0"> Chipotle
+                    <input type="checkbox" name="aderezo" value="mostaza" data-precio="0"> Mostaza
+                    <input type="checkbox" name="aderezo" value="mayonesa" data-precio="0"> Mayonesa
+                </div>
+            
+                
+                <div class="pedido">
+                    <h3>Resumen de tu Baguette</h3>
+                    <p>Tus elecciones:</p>
+
+                    <ul id="resumen">
+                        <li>Selecciona tus personalizaciones</li>
+                    </ul>
+
+                    <div class="total">
+                        Total: $<span id="precio_total">0</span>
+                    </div>
+                </div><br>
+
+                <div class="entrega">
+                    </h3>Método de entrega:</h3>
+                    
+                    <div class="botones">
+                        <button id="btn-sucursal" class="btn-metodo activo">Recoger en tienda</button>
+                        <button id="btn-domicilio" class="btn-metodo">Envío a domicilio</button>
+                    </div>
+                    
+                    <div class="pago">
+                        <p><strong>Seleccionaste:</strong> <span id="seleccion">Recoger en tienda</span></p>
+                    </div>
+                </div>   
+                
+                <div class="comprar">
+                    <button id="hacer_compra">Comprar</button>
+                    <p id="mensaje-compra" role="status" aria-live="polite"></p>
+                </div>
+
+            </main>
+        </div>
+
+    <footer>
+        <h3>CafetiNULL &copy "Aquí no hay bugs, solo buen café"</h3>
+        <h3>
+            Contacto: 
+            <a href="https://www.instagram.com/cafetinull?mdxt=ejZycmcxcG4xZzU3">Instagram</a>
+        </h3>
+        <h3>Fundadores: Zuri  |  Eva  |  Abdiel  |  Nacho</h3>
+    </footer>
+    <script src="js/baguette.js"></script>
+</body>
+</html>

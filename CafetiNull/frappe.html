@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gamboa Montero Zurizaday">
+    <meta name="author" content="Flores Hernandez Eva Guadalupe">
+    <meta name="author" content="Juarez Hernandez Ignacio Adrian">
+    <meta name="author" content="Medrano Santiago Abdiel Abraham">
+    <link rel="stylesheet" href="css/estilo.css">
+    <meta name="date" content="14/10/26">
+    <title>CafetiNull: Frappe.</title>
+</head>
+<body>
+    <header>
+        <h1><img src="img/cafe.png" alt="Taza de cafe"><span class="nrj">   Cafe</span>ti<span class="ngr">NULL   </span><img src="img/cafetinull.png" alt="Cafetinull"></h1>
+        <p>Bebe/compila/repite.</p>
+        <nav class="nav">
+        <a href="cafetinull.html" class="borde">INICIO</a>
+        <a href="cafetinull.html#bebidas" class="borde">BEBIDAS</a>
+        <a href="cafetinull.html#alimentosypostres" class="borde">ALIMENTOS Y POSTRES</a>
+    </nav>
+    </header>
+    <div class="contenido">
+        <aside>
+            <br><img src="img/frappe.jpg" alt="frappe">
+            <h1>FRAPPE</h1>
+        </aside>
+        
+        <main>
+            <h2>Personaliza tu frappe: </h2>
+                <div class="personalizacion">
+                    <h3>Elige el tamaño de tu bebida: </h3>
+                    <input type="radio" name="tamano" value="chico" data-precio="30" checked> Chico $30
+                    <input type="radio" name="tamano" value="mediano" data-precio="45"> Mediano $45
+                    <input type="radio" name="tamano" value="grande" data-precio="60"> Grande $60
+                    <input type="radio" name="tamano" value="extra-grande" data-precio="75"> Extra grande $75
+                    <input type="radio" name="tamano" value="archirequetecontragrande" data-precio="100"> Archirequetecontragrande $100
+                </div>
+   
+                <div class="personalizacion">
+                    <h3>Elige que tipo de leche que deseas para tu bebida: </h3>
+                    <input type="radio" name="leche" value="entera" data-precio="0"> Entera
+                    <input type="radio" name="leche" value="deslactosada" data-precio="10"> Deslactosada $10
+                    <input type="radio" name="leche" value="almendra" data-precio="15"> Almendra $15
+                    <input type="radio" name="leche" value="avena" data-precio="10"> Avena $10
+                    <input type="radio" name="leche" value="sinleche" data-precio="0"> Sin leche        
+                </div>
+
+                <div class="personalizacion">
+                    <h3>Elige el sabor de tu bebida: </h3>
+                    <input type="radio" name="sabor" value="nutella" data-precio="10"> Nutella $10
+                    <input type="radio" name="sabor" value="moka" data-precio="0"> Moka
+                    <input type="radio" name="sabor" value="oreo" data-precio="0"> Oreo
+                    <input type="radio" name="sabor" value="mazapan" data-precio="0"> Mazapán
+                    <input type="radio" name="sabor" value="matcha" data-precio="10"> Matcha $10
+                    <input type="radio" name="sabor" value="taro" data-precio="10"> Taro $10
+                </div>
+
+                <div class="personalizacion">
+                    <h3>Elige adicionales para tu bebida: </h3>
+                    <input type="checkbox" name="adicional" value="crema" data-precio="5"> Crema batida $5
+                    <input type="checkbox" name="adicional" value="tapioca" data-precio="10"> Perlas de tapioca $10
+                    <input type="checkbox" name="adicional" value="galleta" data-precio="10"> Galletas en trozos $10
+                </div>
+            
+                <div class="pedido">
+                    <h3>Resumen de tu Frappe</h3>
+                    <p>Tus elecciones:</p>
+
+                    <ul id="resumen">
+                        <li>Selecciona tus personalizaciones</li>
+                    </ul>
+
+                    <div class="total">
+                        Total: $<span id="precio_total">0</span>
+                    </div>
+                </div><br>
+
+                <div class="entrega">
+                    </h3>Método de entrega:</h3>
+                    
+                    <div class="botones">
+                        <button id="btn-sucursal" class="btn-metodo activo">Recoger en tienda</button>
+                        <button id="btn-domicilio" class="btn-metodo">Envío a domicilio</button>
+                    </div>
+                    
+                    <div class="pago">
+                        <p><strong>Seleccionaste:</strong> <span id="seleccion">Recoger en tienda</span></p>
+                    </div>
+                </div>   
+                <div class="comprar">
+                    <button id="hacer_compra">Comprar</button>
+                    <p id="mensaje-compra" role="status" aria-live="polite"></p>
+                </div>
+            </main>
+        </div>
+
+    <footer>
+        <h3>CafetiNULL &copy "Aquí no hay bugs, solo buen café"</h3>
+        <h3>
+            Contacto: 
+            <a href="https://www.instagram.com/cafetinull?mdxt=ejZycmcxcG4xZzU3">Instagram</a>
+        </h3>
+        <h3>Fundadores: Zuri  |  Eva  |  Abdiel  |  Nacho</h3>
+    </footer>
+
+    <script src="js/frappe.js"></script>
+</body>
+</html>

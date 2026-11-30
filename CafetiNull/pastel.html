@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gamboa Montero Zurizaday">
+    <meta name="author" content="Flores Hernandez Eva Guadalupe">
+    <meta name="author" content="Juarez Hernandez Ignacio Adrian">
+    <meta name="author" content="Medrano Santiago Abdiel Abraham">
+    <link rel="stylesheet" href="css/estilo.css">
+    <meta name="date" content="14/10/26">
+    <title>CafetiNull: Pastel.</title>
+</head>
+<body>
+    <header>
+        <h1><img src="img/cafe.png" alt="Taza de cafe"><span class="nrj">   Cafe</span>ti<span class="ngr">NULL   </span><img src="img/cafetinull.png" alt="Cafetinull"></h1>
+        <p>Bebe/compila/repite.</p>
+        <nav class="nav">
+        <a href="cafetinull.html" class="borde">INICIO</a>
+        <a href="cafetinull.html#bebidas" class="borde">BEBIDAS</a>
+        <a href="cafetinull.html#alimentosypostres" class="borde">ALIMENTOS Y POSTRES</a>
+    </nav>
+    </header>
+    <div class="contenido">
+        <aside>
+            <br><img src="img/pastel.jpg" alt="pastel">
+            <h1>PASTEL</h1>
+        </aside>
+        
+        <main>
+            <h2>Personaliza tu pedido: </h2>
+                <div class="personalizacion">
+                    <h3>Elige cuantas rebanadas quieres:</h3>
+                    <h4>Rebanada $30   |   Pastel completo(8 rebanadas) $200</h4>
+                    <div class="controles">
+                        <button id="menos">-</button>
+                        <span id="cantidad" class="cantidad">0</span>
+                        <button id="mas">+</button>
+                    </div>
+                </div>
+   
+                <div class="personalizacion">
+                    <h3>Elige el sabor de tu pastel: </h3>
+                    <input type="radio" name="sabor" value="zanahoria" data-precio="0" checked>Zanahoria
+                    <input type="radio" name="sabor" value="chocolate" data-precio="0">Chocolate
+                    <input type="radio" name="sabor" value="vainilla" data-precio="0">Vainilla
+                    <input type="radio" name="sabor" value="red_velvet" data-precio="0">Red velvet
+                    <input type="radio" name="sabor" value="q_zarzamora" data-precio="0">Queso con zarzamora
+                </div>
+            
+                <div class="pedido">
+                    <h3>Resumen de tu pastel</h3>
+                    <p>Tus elecciones:</p>
+
+                    <ul id="resumen_pedido">
+                        <li id="rebanadas">1 rebanada de pastel</li>
+                        <li id="resumen">Selecciona tus personalizaciones</li>
+                    </ul>
+
+                    <div class="total">
+                    Total: $<span id="precio_total">0</span>
+                    </div>
+                </div><br>
+
+                <div class="entrega">
+                    </h3>Método de entrega:</h3>
+                    
+                    <div class="botones">
+                        <button id="btn-sucursal" class="btn-metodo activo">Recoger en tienda</button>
+                        <button id="btn-domicilio" class="btn-metodo">Envío a domicilio</button>
+                    </div>
+                    
+                    <div class="pago">
+                        <p><strong>Seleccionaste:</strong> <span id="seleccion">Recoger en tienda</span></p>
+                    </div>
+                </div>   
+                <div class="comprar">
+                    <button id="hacer_compra">Comprar</button>
+                    <p id="mensaje-compra" role="status" aria-live="polite"></p>
+                </div>
+            </main>
+        </div>
+
+    <footer>
+        <h3>CafetiNULL &copy "Aquí no hay bugs, solo buen café"</h3>
+        <h3>
+            Contacto: 
+            <a href="https://www.instagram.com/cafetinull?mdxt=ejZycmcxcG4xZzU3">Instagram</a>
+        </h3>
+        <h3>Fundadores: Zuri  |  Eva  |  Abdiel  |  Nacho</h3>
+    </footer>
+    <script src="js/pastel.js"></script>
+</body>
+</html>

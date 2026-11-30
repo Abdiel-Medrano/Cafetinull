@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+
+/* Ajustes de body */
+body{
+    background-color: rgb(64, 64, 64);
+}
+
+/* Ajusted de header */
+header h1{
+    text-shadow: 2px 2px 4px rgb(87, 82, 82);
+    font-family: Alfa Slab One;
+    text-decoration:underline rgb(132, 60, 12);
+    color: rgb(132, 60, 12);
+    font-size: 70px;
+    text-align: center;
+    margin: 0%;
+}
+header .nrj{
+    color:rgb(197, 90, 17);
+}
+header .ngr{
+    color: rgb(0, 0, 0);
+}
+header p{
+    margin: 0%;
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    font-family: Alfa Slab One;
+} 
+header img{
+    width: 70px;
+    height: 70px;
+    object-fit:fill;
+    border-radius: 100px;
+}  
+
+nav {
+    display: flex;
+    gap: 20px; 
+    background-color: rgb(105, 42, 12) ;
+    padding: 10px;
+    width: 100vw;
+    justify-content: center;
+}
+nav a:hover{
+    background-color: #ffffff;
+    color:black;
+    text-decoration: underline;
+    border: 2px solid black;
+    font-size: 15px;
+}
+.border {
+    background-color: #000000;
+    color: #ffffff;      
+    font-family: Alfa Slab One;
+    text-decoration:none;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid white;
+}
+.nosotros{
+    background-color: rgb(109, 110, 110);
+    border-radius: 10px;
+    width: fit-content;
+    padding: 5px;
+    align-items: center;
+    margin-left: 400px;
+    margin-top: 10px;
+    border: 2px solid rgb(105, 42, 12);
+    color: rgb(206, 203, 203);
+    font-family: Alfa Slab One;
+    text-align: center;
+    font-size: large;
+}
+
+.bebidasyalimentos{
+    align-items: center;
+    margin-left: 500px;
+}
+
+#bebidas h1{
+    margin-left: 370px;
+    color: #ffffff;
+}
+#alimentosypostres h1{
+    margin-left: 300px;
+    color: #ffffff;
+}
+
+footer{
+    margin-top: 20px;
+    background-color: rgb(105, 42, 12);
+    color: #b6abab;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-small;
+    padding: 10px;
+}
+a{
+    color: rgb(157, 158, 158);
+}
+
+#bebidas img{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 170px;
+    border: 8px solid rgb(125, 129, 131);
+}
+#alimentosypostres img{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 170px;
+    border: 8px solid rgb(125, 129, 131);
+}
